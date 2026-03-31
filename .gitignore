@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Week6_Shootout-executed.ipynb
+data/gaemi_202407.json
+data/ne_monsoon_202401.json
